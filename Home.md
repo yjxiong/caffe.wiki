@@ -11,6 +11,6 @@ This wiki page responds to a few frequently asked questions.
 
 - [[General Model training|Model Training]]
   - cuDNN and `richness`
-  - Training on multiple nodes
+  - Training on multiple GPUs/nodes
   - CPU only training
   - Gather layer

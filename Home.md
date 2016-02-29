@@ -7,7 +7,7 @@ This wiki page responds to a few frequently asked questions.
 - [[Running action recognition experiments|Action Receognition]]
   - Optical flow extraction
   - Class score inference
-  - Flow model initialization
+  - Train your own model
 
 - [[General Model training|Model Training]]
   - cuDNN and `richness`

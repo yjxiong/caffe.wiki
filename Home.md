@@ -9,7 +9,7 @@ This wiki page responds to a few frequently asked questions.
   - Class score inference
   - Flow model initialization
 
-- [[Model training|Model Training]]
+- [[General Model training|Model Training]]
   - cuDNN and `richness`
   - Training on multiple nodes
   - CPU only training
